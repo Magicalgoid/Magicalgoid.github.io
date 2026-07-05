@@ -3,13 +3,13 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: Hexo
-subtitle: ""
-description: ""
-keywords:
-author: John Doe
-language: en
-timezone: ""
+title: 欢迎来到我的博客
+subtitle: 'PWN / CTF / Linux / Security Research / Kernel'
+description: '一名热爱CTF和二进制的大学生'
+keywords: PWN, CTF, Linux, Binary Security
+author: Magicalgoid
+language: zh-CN
+timezone: Asia/Shanghai
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'

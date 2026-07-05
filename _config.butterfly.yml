@@ -1,0 +1,10 @@
+# Butterfly theme config override
+
+index_img: false
+default_top_img: false
+archive_img: false
+tag_img: false
+category_img: false
+
+home_top:
+  enable: false
